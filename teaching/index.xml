@@ -9,6 +9,13 @@
     <lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://jscalvert.github.io/teaching/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Advanced Data Science and Artificial Intelligence</title>
+      <link>https://jscalvert.github.io/teaching/math419spring2027/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jscalvert.github.io/teaching/math419spring2027/</guid>
+      <description>&lt;h3 id=&#34;course-description&#34;&gt;Course description &lt;a href=&#34;#course-description&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&amp;sect;&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;p&gt;Advanced topics in data science, emphasizing mathematical foundations and computational methods of modern machine learning and artificial intelligence. Representative topics include information theory, dimension reduction, optimization, matrix methods, and transformer architectures. Drawing on prior coursework, students formulate and analyze models, implement and evaluate methods, and undertake open-ended projects. Emphasis is placed on communicating findings clearly using disciplinary-standard tools and conventions.&lt;/p&gt;&#xA;&lt;h3 id=&#34;tentative-course-outline&#34;&gt;Tentative course outline &lt;a href=&#34;#tentative-course-outline&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&amp;sect;&lt;/a&gt;&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;Predictors.&lt;/strong&gt; Review of regression and classification methods, including tree-based methods, boosting, and neural networks. Gradient descent and its variants.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Statistical learning theory.&lt;/strong&gt; Empirical risk minimization, Bayes predictor, generalization bounds, inductive bias, no-free-lunch theorem.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Information theory.&lt;/strong&gt; Entropy, mutual information, data processing inequality, Fano&amp;rsquo;s inequality, entropy estimators.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Low-rank models.&lt;/strong&gt; Singular value decomposition, principal component analysis, matrix completion, regularized factorization, collaborative filtering.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Representation learning.&lt;/strong&gt; Manifold hypothesis, intrinsic dimension, autoencoders, embeddings, linear probes, sparse autoencoders.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Transformers.&lt;/strong&gt; Attention, language modeling, interpretation.&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>Mathematical Techniques in Data Science</title>
       <link>https://jscalvert.github.io/teaching/math637fall2026/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
